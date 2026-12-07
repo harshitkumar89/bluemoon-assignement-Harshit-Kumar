@@ -34,9 +34,7 @@ This report analyzes the publicly reported BlueMoon browser-to-Windows exploit c
 
 ## 4. Annotated Chain Diagram
 
-*(Note: To view the diagram, ensure the image file `BlueMoon_Chain_Diagram.png` is uploaded to the root of this repository.)*
-
-![BlueMoon Exploit Chain Diagram](BlueMoon_Chain_Diagram.png)
+*(Note: To view the diagram, ensure the image file `Bluemoon.png.png` is uploaded to the root of this repository.)
 
 *Figure 1: Annotated chain diagram. Red boxes indicate vulnerability stages; Green boxes indicate security boundaries or execution results.*
 
